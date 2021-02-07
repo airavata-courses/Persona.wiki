@@ -4,13 +4,22 @@
 
 Our goal is to build Photo sharing application, where the user can upload/download and can able to share his photos within a particular group or to user. 
 
-**Napkin Diagram**
+## Napkin Diagram:
 
-![Persona_napkin_diagram](https://raw.githubusercontent.com/airavata-courses/Persona/main/Persona_napkin_diagram.png)
+![Persona_napkin_diagram](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/Persona_napkin_diagram.png)
 
+## User Action Flow Chart:
+![Persona_user action flow chart](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/user_action_flow_chart.png)
 
-Architecture Diagram
+## Architecture Diagram:
+![Persona_user action flow chart](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/Architect-flow.png)
 
-
-Contacts
+## Team Persona
+ # Spring 2021 Team:
+   1) Xiao Xiong (the GitHub account BrockDW and xixiong are both representing Xiao Xiong)
+   2) Kenneth Zhang
+   3) Saitheja Velmula
+   4) Suresh is currently pursuing Masters's in Indiana University Bloomington in Computer science. He worked in HSBC and has 4 years of 
+     experience in Java, Springboot, Mulesoft, and various analytics tools.
+     
 

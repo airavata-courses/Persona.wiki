@@ -18,7 +18,7 @@ Our goal is to build Photo sharing application, where the user can upload/downlo
  # Spring 2021 Team:
    1) Xiao Xiong (the GitHub account BrockDW and xixiong are both representing Xiao Xiong), currently pursuing MS in IU and have worked in a start-up company as a web-developer, familiar with nodejs, reactjs, vuejs and MySQL.
    2) Kenneth Zhang
-   3) Saitheja Velmula, currently pursuing MS in CS at IU Bloomington and have worked as a software engineer at TCS experience in java.
+   3) Saitheja Velmula, currently pursuing MS in CS at IU Bloomington and have worked as a software engineer at TCS, familiar with Java.
    4) Suresh, currently pursuing Masters's in Indiana University Bloomington in Computer science. He worked in HSBC and has 4 years of 
      experience in Java, Springboot, Mulesoft, and various analytics tools.
      

@@ -6,10 +6,13 @@ Our UX design basically followed our user action flow chart, in which users will
 
 # Detailed Look:
 We split the entire project into four pages:
+
 ## Login Page
-* photo needed here
+
+![ui-login](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/ux_design/ui-login-page.png)
 ## Home Page
-* photo needed here
+
+![ui-home](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/ux_design/ui-home-page.png)
 ## Gallery Page
 
 ![ui-gallery](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/ux_design/ui-gallery.png)

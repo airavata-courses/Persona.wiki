@@ -11,6 +11,15 @@ We split the entire project into four pages:
 ## Home Page
 * photo needed here
 ## Gallery Page
-* photo needed here
+
+![ui-gallery](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/ux_design/ui-gallery.png)
+Gallery view. When hovering over image thumbnail, a share and download button appear.
+
+![ui_gallery_selected](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/ux_design/ui-gallery-selected-image.png)
+Gallery view when image is selected. Selected image is magnified and other images move to the side.
+
+![ui_gallery_add](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/ux_design/ui-gallery-add.png)
+Modal window for adding an image.
+
 ## Friends Page
 * photo needed here

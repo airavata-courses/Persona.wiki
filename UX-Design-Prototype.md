@@ -1,6 +1,6 @@
 # Overall View
 Our UX design basically followed our user action flow chart, in which users will have ways to upload images, download images, share images and search images. 
-* photo needed here
+![page_interaction_design](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagram/page_interaction_design.png)
 
 
 

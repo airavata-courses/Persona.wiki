@@ -25,4 +25,11 @@ Gallery view when image is selected. Selected image is magnified and other image
 Modal window for adding an image.
 
 ## Friends Page
-* photo needed here
+![ui-friend-page](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/ux_design/ui-friend-page.png)
+Friend Page for managing friends and groups
+
+![ui-friend-page-group](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/ux_design/ui-friend-page-group.png)
+When the user click add new group, a separate window will show up allowing the user to add a friend to that group
+
+![ui-friend-page-add](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/ux_design/ui-friend-page-add.png)
+Adding a new friend by that user's email/account information

@@ -6,4 +6,12 @@
 * Create a metadata extracting and searching microservices
 * Create a User Service microservices
 
+# Instruction for compiling
+## front end
+## gateway
+## user service
+## image upload & download
+## metadata extraction & search
+
+
 

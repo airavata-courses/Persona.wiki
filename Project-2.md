@@ -38,7 +38,6 @@ This microservices is responsible for authenticating user and also it maintains 
 <br>
 <pre>
 Steps to run
-* import imageservice
 * mvn clean install
 * mvn spring-boot:run
 </pre>
@@ -60,7 +59,6 @@ This microservices is responsible for uploading/downloading images in Google Dri
 <br>
 <pre>
 Steps to run
-* import imageservice
 * mvn clean install
 * mvn spring-boot:run
 </pre>

@@ -1,3 +1,12 @@
+# Goal:
+* Create a draft front end page according to the UX design
+* Create a gateway that communicates between microservices and front end
+* Create a message broker that organize the request and communicate between microservices and front end
+* Create an image upload/download microservices
+* Create a metadata extracting and searching microservices
+* Create a User Service microservices
+
+# Instruction for compiling
 <details>
 <summary>Code Setup</summary>
 <br>
@@ -54,5 +63,26 @@ Steps to run
 * import imageservice
 * mvn clean install
 * mvn spring-boot:run
+</pre>
+</details>
+
+<details>
+<summary>Metadata Extraction</summary>
+<br>
+This microservices is responsible for extracting metadata from images and store the metadata into the database, also search through input information in the database
+<br><br>
+* Framework: Flask
+<br>
+* Database: MYSQL
+<br>
+* Language : Python 
+<br>
+* running on: http://127.0.0.1:5000/
+<br>
+<br>
+<pre>
+Steps to run
+* pip install -r requirements.txt
+* py ./hello.py
 </pre>
 </details>

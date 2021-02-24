@@ -59,8 +59,12 @@ This microservices is responsible for uploading/downloading images in Google Dri
 <br>
 <pre>
 Steps to run
+* create a database with name: userservice
+* configure user and password of MySQL application.yml
+* change the classpath of credentials.json in the application configuration file
 * mvn clean install
 * mvn spring-boot:run
+* one the api has been started, click the verification code URL in the console and verify with the credentials provided in the application.yml
 </pre>
 </details>
 

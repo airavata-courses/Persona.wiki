@@ -64,7 +64,7 @@ Steps to run
 * change the classpath of credentials.json in the application configuration file
 * mvn clean install
 * mvn spring-boot:run
-* one the api has been started, click the verification code URL in the console and verify with the credentials provided in the application.yml
+* once the api has been started, click the verification code URL in the console and verify with the credentials provided in the application.yml
 </pre>
 </details>
 

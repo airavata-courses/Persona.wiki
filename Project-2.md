@@ -59,6 +59,7 @@ Make sure UserService is selected in the Package Explorer.
 Choose "Run as > Maven build..."
 In the window that appears, enter "spring-boot:run"
 Click "Apply" and "Run"
+The UserService should now be running.
 </pre>
 </details>
 

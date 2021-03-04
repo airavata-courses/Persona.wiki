@@ -255,11 +255,19 @@ This microservice extracts metadata from images and stores the metadata in the d
 
 Steps to run
 
+- Open the code in either cmd or terminal
+
 - Navigate to `/MetadataExtraction`
 
-- `pip install -r requirements.txt`
+- run `pip install -r requirements.txt`
 
-- `py ./hello.py`
+- run `py ./hello.py`
+
+- after that, you should see the service running. 
+
+- In the front end, upload any images
+
+- In xampp, go to MySQL -> metadatadb -> image_metadata, you should see the metadata are stored
 
 Note: If running on Linux or MacOS, you will need to install exiftool here: https://exiftool.org/
 

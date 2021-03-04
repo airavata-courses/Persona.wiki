@@ -104,16 +104,16 @@ This microservice is responsible for authenticating users. It maintains users' d
 <summary>Image Service</summary>
 <br>
 This microservice is responsible for uploading/downloading images to Google Drive. It also maintains the MySQL database.
-<br><br>
-* Framework: Spring Boot
-<br>
-* Database: MYSQL
-<br>
-* Language : JAVA
-<br>
-* running on: http://localhost:2222
-<br>
-<br>
+ 
+- Framework: Spring Boot
+ 
+- Database: MySQL
+ 
+- Language : Java
+ 
+- running on: http://localhost:2222
+ 
+<h4>Steps to run</h4>
 
 - Open Eclipse.
 

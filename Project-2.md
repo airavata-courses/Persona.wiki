@@ -23,7 +23,7 @@ Please make sure you have these dependencies before installing the project.
 </pre>
 For detailed steps on installing the above dependencies, see the following:
 
-- For Node and React: https://medium.com/@kingsley.davidakindele/install-and-setup-react-js-on-ubuntu-20-04-from-scratch-a49ba20c612b
+- For Node and React (Option 3 recommended): https://medium.com/@kingsley.davidakindele/install-and-setup-react-js-on-ubuntu-20-04-from-scratch-a49ba20c612b
 
 - MySQL: https://dev.mysql.com/downloads/installer/ Install the developer version which includes MySQL workbench
 

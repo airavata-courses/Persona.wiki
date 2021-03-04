@@ -6,6 +6,13 @@
 * Create a metadata extracting and searching microservices
 * Create a User Service microservices
 
+# Prerequisite
+* xampp needs to be installed and running.
+* if you don't have any password for MySQL, please remove the password entry in application.yml 
+* if you have any password, please add the password entry
+* please copy the client_secret.json in \ImageService\FileService\src\main\resources\googledrive to a local folder and add the folder path to line 38 in \ImageService\FileService\src\main\java\com\file\config\AppConfiguration.java
+* after that the code should be both compilable from linux and windows
+
 # Instruction for compiling
 <details>
 <summary>Dependencies</summary>

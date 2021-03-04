@@ -11,6 +11,7 @@
 <summary>Dependencies</summary>
 <br>
 <h3>Dependencies</h3>
+
 Please make sure you have these dependencies before installing the project.
 <pre>
 * Node/NPM/NVM
@@ -23,7 +24,11 @@ Please make sure you have these dependencies before installing the project.
 </pre>
 For detailed steps on installing the above dependencies, see the following:
 
-- For Node and React (Option 3 recommended): https://medium.com/@kingsley.davidakindele/install-and-setup-react-js-on-ubuntu-20-04-from-scratch-a49ba20c612b
+- For Node and React (Option 3 recommended if using Linux/MacOS): 
+
+- - https://medium.com/@kingsley.davidakindele/install-and-setup-react-js-on-ubuntu-20-04-from-scratch-a49ba20c612b 
+
+- - https://www.robinwieruch.de/react-js-windows-setup
 
 - MySQL: https://dev.mysql.com/downloads/installer/ Install the developer version which includes MySQL workbench
 
@@ -77,6 +82,10 @@ This microservice is responsible for authenticating users. It maintains users' d
 
 - Click "Finish"
 
+- Open the file `application.yml` in `src/main/resources`
+
+- Make sure the url port, username, and password match your MySQL credentials
+
 - Click on the Run button (the green arrow)
 
 - Make sure UserService is selected in the Package Explorer. 
@@ -115,6 +124,10 @@ This microservice is responsible for uploading/downloading images to Google Driv
 - Find the ImageService directory in the Persona repo
 
 - Click "Finish"
+
+- Open the file `application.yml` in `src/main/resources`
+
+- Make sure the url port, username, and password match your MySQL credentials
 
 - Click on the Run button (the green arrow)
 

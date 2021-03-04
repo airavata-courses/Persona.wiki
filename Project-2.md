@@ -33,6 +33,23 @@ For detailed steps on installing the above dependencies, see the following:
 </details>
 
 <details>
+<summary>MySQL Database</summary>
+
+<h3>Creating the database</h3>
+
+Open MySQL workbench
+
+- Click on the ![create-schema](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/add-schema.png) button to create a schema
+
+- Name the new schema `userservice`
+
+- In the SCHEMAS tab, select `userservice`
+
+- In the Query editor, execute `create table (id int, user_name text);`
+
+</details>
+
+<details>
 <summary>User Service</summary>
 <h3>User Service</h3>
 <br>
@@ -46,18 +63,6 @@ This microservice is responsible for authenticating users. It maintains users' d
  
 - running on: `http://localhost:3333`
 <br>
-<h3>Creating the database</h3>
-
-Open MySQL workbench
-
-- Click on the ![create-schema](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/add-schema.png) button to create a schema
-
-- Name the new schema `userservice`
-
-- In the SCHEMAS tab, select `userservice`
-
-- In the Query editor, execute `create table (id int, user_name text);`
-
 
 
 <h3>Running the User Service</h3>
@@ -89,7 +94,7 @@ Open MySQL workbench
 <details>
 <summary>Image Service</summary>
 <br>
-This microservices is responsible for uploading/downloading images in Google Drive and also it maintains in MYSQL database
+This microservice is responsible for uploading/downloading images to Google Drive. It also maintains the MySQL database.
 <br><br>
 * Framework: Spring Boot
 <br>
@@ -100,36 +105,55 @@ This microservices is responsible for uploading/downloading images in Google Dri
 * running on: http://localhost:2222
 <br>
 <br>
-<pre>
-Steps to run
-* create a database with name: userservice
-* configure user and password of MySQL application.yml
-* change the classpath of credentials.json in the application configuration file
-* mvn clean install
-* mvn spring-boot:run
-* once the api has been started, click the verification code URL in the console and verify with the credentials provided in the application.yml
-</pre>
+
+- Open Eclipse.
+
+- Go to File... Import
+
+- Select "Existing Maven Projects" and click "Next >"
+
+- Find the ImageService directory in the Persona repo
+
+- Click "Finish"
+
+- Click on the Run button (the green arrow)
+
+- Make sure ImageService is selected in the Package Explorer. 
+
+- Choose "Run as > Maven build..."
+
+- In the window that appears, enter `spring-boot:run` in Goals
+
+- Click "Apply" and "Run"
+
+- The ImageService should now be running.
 </details>
 
 <details>
-<summary>Metadata Extraction</summary>
+<summary>Metadata Extraction Service</summary>
 <br>
-This microservices is responsible for extracting metadata from images and store the metadata into the database, also search through input information in the database
+This microservice extracts metadata from images and stores the metadata in the database. It can also perform database searches based on metadata.
 <br><br>
 * Framework: Flask
 <br>
-* Database: MYSQL
+* Database: MySQL
 <br>
 * Language : Python 
 <br>
 * running on: http://127.0.0.1:5000/
 <br>
 <br>
-<pre>
+
 Steps to run
-* pip install -r requirements.txt
-* py ./hello.py
-</pre>
+
+- Navigate to `/MetadataExtraction`
+
+- `pip install -r requirements.txt`
+
+- `py ./hello.py`
+
+Note: If running on Linux or MacOS, you will need to install exiftool here: https://exiftool.org/
+
 </details>
 
 <details>

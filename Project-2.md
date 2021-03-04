@@ -54,8 +54,11 @@ Go to File... Import
 Select "Existing Maven Projects" and click "Next >"
 Find the UserService directory in the Persona repo
 Click "Finish"
-mvn clean install
-mvn spring-boot:run
+Click on the Run button (the green arrow)
+Make sure UserService is selected in the Package Explorer. 
+Choose "Run as > Maven build..."
+In the window that appears, enter "spring-boot:run"
+Click "Apply" and "Run"
 </pre>
 </details>
 

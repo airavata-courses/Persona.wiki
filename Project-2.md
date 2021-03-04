@@ -10,22 +10,32 @@
 <details>
 <summary>Code Setup</summary>
 <br>
-Dependecies
-<br><br>
+<h3>Dependencies</h3>
 Please make sure you have these dependencies before installing the project.
 <pre>
-* Node/Npm
+* Node/NPM/NVM
+* React
 * Java
 * Python 3.8
-* SQL
-* Maven
+* MySQL
+* Maven (included if using Eclipse)
+
 </pre>
+For detailed steps on installing the above dependencies, see the following:
+
+- For Node and React: https://medium.com/@kingsley.davidakindele/install-and-setup-react-js-on-ubuntu-20-04-from-scratch-a49ba20c612b
+
+- MySQL: https://dev.mysql.com/downloads/installer/
+
+- For Java and Maven, we recommend using Eclipse: https://www.eclipse.org/downloads/
+
+- Python 3.8: https://www.python.org/downloads/
 </details>
 
 <details>
 <summary>User Service</summary>
 <br>
-This microservices is responsible for authenticating user and also it maintains users data in MYSQL database
+This microservice is responsible for authenticating users. It maintains users' data in a MySQL database.
 <br><br>
 * Framework: Spring Boot
 <br>
@@ -36,10 +46,16 @@ This microservices is responsible for authenticating user and also it maintains 
 * running on: http://localhost:3333
 <br>
 <br>
+<h3>Steps to run</h3>
 <pre>
-Steps to run
-* mvn clean install
-* mvn spring-boot:run
+
+Open Eclipse.
+Go to File... Import
+Select "Existing Maven Projects" and click "Next >"
+Find the UserService directory in the Persona repo
+Click "Finish"
+mvn clean install
+mvn spring-boot:run
 </pre>
 </details>
 

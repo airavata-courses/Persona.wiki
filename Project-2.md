@@ -108,6 +108,50 @@ This microservice is responsible for authenticating users. It maintains users' d
 </details>
 
 <details>
+<summary>Gateway Service</summary>
+<h3>Gateway Service</h3>
+<br>
+
+ 
+- Framework: Spring Boot
+ 
+- Database: MySQL
+ 
+- Language : Java
+ 
+- running on: `http://localhost:8080`
+<br>
+
+
+<h3>Running the Gateway Service</h3>
+
+- Open Eclipse.
+
+- Go to File... Import
+
+- Select "Existing Maven Projects" and click "Next >"
+
+- Find the UserService directory in the Persona repo
+
+- Click "Finish"
+
+- Open the file `application.yml` in `src/main/resources`
+
+- Click on the Run button (the green arrow)
+
+- Make sure UserService is selected in the Package Explorer. 
+
+- Choose "Run as > Maven build..."
+
+- In the window that appears, enter `spring-boot:run` in Goals
+
+- Click "Apply" and "Run"
+
+- The GatewayService should now be running.
+
+</details>
+
+<details>
 <summary>Session Service</summary>
 <h3>Session Service</h3>
 <br>

@@ -8,7 +8,7 @@
 
 # Instruction for compiling
 <details>
-<summary>Code Setup</summary>
+<summary>Dependencies</summary>
 <br>
 <h3>Dependencies</h3>
 Please make sure you have these dependencies before installing the project.
@@ -25,7 +25,7 @@ For detailed steps on installing the above dependencies, see the following:
 
 - For Node and React: https://medium.com/@kingsley.davidakindele/install-and-setup-react-js-on-ubuntu-20-04-from-scratch-a49ba20c612b
 
-- MySQL: https://dev.mysql.com/downloads/installer/
+- MySQL: https://dev.mysql.com/downloads/installer/ Install the developer version which includes MySQL workbench
 
 - For Java and Maven, we recommend using Eclipse: https://www.eclipse.org/downloads/
 
@@ -34,33 +34,56 @@ For detailed steps on installing the above dependencies, see the following:
 
 <details>
 <summary>User Service</summary>
+<h3>User Service</h3>
 <br>
 This microservice is responsible for authenticating users. It maintains users' data in a MySQL database.
-<br><br>
-* Framework: Spring Boot
+ 
+- Framework: Spring Boot
+ 
+- Database: MySQL
+ 
+- Language : Java
+ 
+- running on: `http://localhost:3333`
 <br>
-* Database: MYSQL
-<br>
-* Language : JAVA
-<br>
-* running on: http://localhost:3333
-<br>
-<br>
-<h3>Steps to run</h3>
-<pre>
+<h3>Creating the database</h3>
 
-Open Eclipse.
-Go to File... Import
-Select "Existing Maven Projects" and click "Next >"
-Find the UserService directory in the Persona repo
-Click "Finish"
-Click on the Run button (the green arrow)
-Make sure UserService is selected in the Package Explorer. 
-Choose "Run as > Maven build..."
-In the window that appears, enter "spring-boot:run"
-Click "Apply" and "Run"
-The UserService should now be running.
-</pre>
+Open MySQL workbench
+
+- Click on the ![create-schema](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/add-schema.png) button to create a schema
+
+- Name the new schema `userservice`
+
+- In the SCHEMAS tab, select `userservice`
+
+- In the Query editor, execute `create table (id int, user_name text);`
+
+
+
+<h3>Running the User Service</h3>
+
+- Open Eclipse.
+
+- Go to File... Import
+
+- Select "Existing Maven Projects" and click "Next >"
+
+- Find the UserService directory in the Persona repo
+
+- Click "Finish"
+
+- Click on the Run button (the green arrow)
+
+- Make sure UserService is selected in the Package Explorer. 
+
+- Choose "Run as > Maven build..."
+
+- In the window that appears, enter `spring-boot:run` in Goals
+
+- Click "Apply" and "Run"
+
+- The UserService should now be running.
+
 </details>
 
 <details>
@@ -107,4 +130,17 @@ Steps to run
 * pip install -r requirements.txt
 * py ./hello.py
 </pre>
+</details>
+
+<details>
+<summary>Front end</summary>
+
+<h3>Front end</h3>
+
+- Navigate to `persona-frontend` and execute `npm i`
+
+- To start the frontend, execute `npm start`
+
+- The frontend should start in your browser at `localhost:3000`
+
 </details>

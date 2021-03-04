@@ -108,6 +108,52 @@ This microservice is responsible for authenticating users. It maintains users' d
 </details>
 
 <details>
+<summary>Session Service</summary>
+<h3>Session Service</h3>
+<br>
+This microservice is responsible for storing the sessions of the user.
+ 
+- Framework: Spring Boot
+ 
+- Database: MySQL
+ 
+- Language : Java
+ 
+- running on: `http://localhost:5555`
+<br>
+
+
+<h3>Running the Session Service</h3>
+
+- Open Eclipse.
+
+- Go to File... Import
+
+- Select "Existing Maven Projects" and click "Next >"
+
+- Find the SessionService directory in the Persona repo
+
+- Click "Finish"
+
+- Open the file `application.yml` in `src/main/resources`
+
+- Make sure the url port, username, and password match your MySQL credentials
+
+- Click on the Run button (the green arrow)
+
+- Make sure SessionService is selected in the Package Explorer. 
+
+- Choose "Run as > Maven build..."
+
+- In the window that appears, enter `spring-boot:run` in Goals
+
+- Click "Apply" and "Run"
+
+- The SessionService should now be running.
+
+</details>
+
+<details>
 <summary>Image Service</summary>
 <br>
 This microservice is responsible for uploading/downloading images to Google Drive. It also maintains the MySQL database.
@@ -141,12 +187,11 @@ This microservice is responsible for uploading/downloading images to Google Driv
 - Make sure ImageService is selected in the Package Explorer. 
 
 - Choose "Run as > Maven build..."
-
+- Change the credentials.Json path under src/main/java/com.file.config.AppConfiguration file
 - In the window that appears, enter `spring-boot:run` in Goals
-
 - Click "Apply" and "Run"
-
-- The ImageService should now be running.
+- The ImageService should now be running
+- Once Image service is started click the verify link under-console log. It will ask for authentication, please authenticate with Gmail & password present under app.properties.
 </details>
 
 <details>

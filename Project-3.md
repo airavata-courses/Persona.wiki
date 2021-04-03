@@ -11,7 +11,7 @@
 ## jenkins workflow:
 * If it is too simple and straight forward then we can skip this. 
 
-# Details
+# Details (could be steps to establish the pipeline, or detailed explanation, etc.)
 
 <details>
 <summary>Dockerizing each service</summary>

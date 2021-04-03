@@ -1,3 +1,8 @@
+# Goal
+* Containerize each microservices, including front-end service
+* Establish CI/CD to automatically test and deploy the system
+* Use Kubernetes cluster to manage and deploy the system to the jetstream
+
 We have performed the below tasks for  Milestone 3
 
 <details>

@@ -3,6 +3,14 @@
 * Establish CI/CD to automatically test and deploy the system
 * Use Kubernetes cluster to manage and deploy the system to the jetstream
 
+# Diagrams:
+## Deployment Flow Diagram
+* the one we use to represent how our project is automatically deployed from GitHub pushes
+## Docker Image Diagram
+* the one which display the internal relationship between images
+## jenkins workflow:
+* If it is too simple and straight forward then we can skip this. 
+
 We have performed the below tasks for  Milestone 3
 
 <details>

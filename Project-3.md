@@ -2,26 +2,27 @@ We have performed the below tasks for  Milestone 3
 
 <details>
 <summary>Dockerizing each service</summary>
-<br>
 <h3>Dockerizing each service</h3>
-
-Please make sure you have these dependencies before installing the project.
-<pre>
-* Node/NPM/NVM
-* React
-* Java
-* Python 3.8
-* MySQL
-* Maven (included if using Eclipse)
-
-</pre>
+Docker info in here
 </details>
 
+<details>
+<summary>Establishing CI/CD pipeline using Jenkins</summary>
+<h3>Establishing CI/CD pipeline using Jenkins</h3>
+CI/CD info in here
+</details>
 
- * 
- * Establishing CI/CD pipeline using Jenkins
- * VM Creation and kubernetes setup
- * Deploying containerized services from dockerhub to kubernetes cluster using CI/CD jenkins pipeline
+<details>
+<summary>VM Creation and kubernetes setup</summary>
+<h3>VM Creation and kubernetes setup</h3>
+Kubernetes steps here
+</details>
+
+<details>
+<summary>Deployed to Jetstream</summary>
+<h3>Deployed to Jetstream</h3>
+Deploying containerized services from dockerhub to kubernetes cluster using CI/CD jenkins pipeline
+</details>
 
 
 

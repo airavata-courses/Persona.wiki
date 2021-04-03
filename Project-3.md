@@ -11,7 +11,7 @@
 ## jenkins workflow:
 * If it is too simple and straight forward then we can skip this. 
 
-We have performed the below tasks for  Milestone 3
+# Details
 
 <details>
 <summary>Dockerizing each service</summary>

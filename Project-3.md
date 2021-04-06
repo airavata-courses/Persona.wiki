@@ -25,7 +25,9 @@ Website URL: http://149.165.172.87/
 <h3>Dockerizing each service</h3>
 Docker info in here
 </details>
+
 ***
+
 <details>
 <summary>Establishing CI/CD pipeline using Jenkins</summary>
 <h3>Establishing CI/CD pipeline using Jenkins</h3>
@@ -58,13 +60,17 @@ Below is the snippet of our jenkins pipeline
 
 ![Persona_Jenkins](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/persona_jenkins.png)
 </details>
+
 ***
+
 <details>
 <summary>VM Creation and kubernetes setup</summary>
 <h3>VM Creation and kubernetes setup</h3>
 Kubernetes steps here
 </details>
+
 ***
+
 <details>
 <summary>Deployed to Jetstream</summary>
 <h3>Deployed to Jetstream</h3>

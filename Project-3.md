@@ -6,7 +6,10 @@
 
 # Diagrams:
 ## Deployment Flow Diagram
+![](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/deployment_diagram.png)
 * the one we use to represent how our project is automatically deployed from GitHub pushes
+
+
 ## Docker
 * We have created a docker image for each of our microservices and tested it locally.
 * Later on, we have automated this containerization part using Jenkins, which pulls the code from Github.

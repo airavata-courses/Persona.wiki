@@ -1,16 +1,23 @@
 # Goal
 * Containerize each microservices, including front-end service
-* Establish CI/CD to automatically test and deploy the system
+* Establish CI/CD pipeline with Jenkins
 * Use Kubernetes cluster to manage and deploy the system to the jetstream
+* Scripts for management and deployment on Kubernetes
 
 # Diagrams:
 ## Deployment Flow Diagram
 * the one we use to represent how our project is automatically deployed from GitHub pushes
-## Docker Image Diagram
-* the one which display the internal relationship between images
-## jenkins workflow:
-* If it is too simple and straight forward then we can skip this. 
+## Docker
+* We have created a docker image for each of our microservices and tested it locally.
+* Later on, we have automated this containerization part using Jenkins, which pulls the code from Github.
 
+## Milestone 3 workflow:
+* Each service has its own branch created with {service_name}-Jenkins.
+* Any code changes or Git commit in that branch will trigger the pipeline of that particular service.
+* It will update the latest image on the Docker hub.
+* After the creation of the new image, Jenkins will ssh into the Kubernetes cluster and deploys the latest image using kubernetes deployment file.
+
+Website URL: http://149.165.172.87/
 # Details (could be steps to establish each part, or detailed explanation, etc.)
 
 <details>

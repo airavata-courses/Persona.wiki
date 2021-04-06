@@ -29,7 +29,34 @@ Docker info in here
 <details>
 <summary>Establishing CI/CD pipeline using Jenkins</summary>
 <h3>Establishing CI/CD pipeline using Jenkins</h3>
-CI/CD info in here
+For CI/CD part we have used Jenkins that is deployed on a VM on jetstream. We have configured a script to poll from GitHub, which automatically triggers the pipeline when a commit or code change is placed on either of the branches ending with {service-name}-Jenkins.
+<br>
+<h3> CI/CD Steps: </h3>
+
+- Cloning repository from Github
+
+- Building repository by installing the dependencies using mvn, pip, npm
+
+- running the unit tests of the services
+
+- Building the docker image and pushing it into the docker hub
+
+- Deleting the Local Image
+
+- SSH into kubernetes and applying the deployment files to create a pod/service
+<br>
+
+***
+Jenkins can be accessed at [Persona_Jenkins](http://149.165.170.161:8080/job/persona/)
+ 
+<br>
+UserName: peronsateam
+<br>
+Password: personateam
+<br>
+Below is the snippet of our jenkins pipeline
+
+![Persona_Jenkins](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/persona_jenkins.png)
 </details>
 
 <details>
@@ -47,3 +74,9 @@ Deploying containerized services from dockerhub to kubernetes cluster using CI/C
 
 
 
+
+***
+
+***
+
+***

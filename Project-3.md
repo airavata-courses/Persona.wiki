@@ -6,8 +6,8 @@
 
 # Diagrams:
 ## Deployment Flow Diagram
-![](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/deployment_diagram.png)
 * the one we use to represent how our project is automatically deployed from GitHub pushes
+![](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/deployment_diagram.png)
 
 
 ## Docker

@@ -5,7 +5,6 @@
 * Scripts for management and deployment on Kubernetes
 
 # Deployment Flow Diagram
-* the one we use to represent how our project is automatically deployed from GitHub pushes
 ![](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/deployment_diagram_ver3.png)
 
 
@@ -13,19 +12,17 @@
 * We have created a docker image for each of our microservices and tested it locally.
 * Later on, we have automated this containerization part using Jenkins, which pulls the code from Github.
 * The ideal relationship between containers is as follow
-![](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/docker_relationship_diagram.png)
+![](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/docker_relationship_diagram_ver2.png)
 
-## Milestone 3 workflow:
+# Project 3 Instructions:
+### Website URL: http://149.165.172.87/
 * Each service has its own branch created with {service_name}-Jenkins.
 * Any code changes or Git commit in that branch will trigger the pipeline of that particular service.
 * It will update the latest image on the Docker hub.
-* After the creation of the new image, Jenkins will ssh into the Kubernetes cluster and deploys the latest image using kubernetes deployment file.
-
-Website URL: http://149.165.172.87/
-# Details (could be steps to establish each part, or detailed explanation, etc.)
+* After the creation of the new image, Jenkins will ssh into the Kubernetes cluster and deploys the latest image using the Kubernetes deployment file.
 
 
-***
+# Details
 
 <details>
 <summary>Establishing CI/CD pipeline using Jenkins</summary>

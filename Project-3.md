@@ -4,15 +4,15 @@
 * Use Kubernetes cluster to manage and deploy the system to the jetstream
 * Scripts for management and deployment on Kubernetes
 
-# Diagrams:
-## Deployment Flow Diagram
+# Deployment Flow Diagram
 * the one we use to represent how our project is automatically deployed from GitHub pushes
 ![](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/deployment_diagram_ver3.png)
 
 
-## Docker
+# Docker Image Relationships
 * We have created a docker image for each of our microservices and tested it locally.
 * Later on, we have automated this containerization part using Jenkins, which pulls the code from Github.
+![](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/docker_relationship_diagram.png)
 
 ## Milestone 3 workflow:
 * Each service has its own branch created with {service_name}-Jenkins.

@@ -12,6 +12,7 @@
 # Docker Image Relationships
 * We have created a docker image for each of our microservices and tested it locally.
 * Later on, we have automated this containerization part using Jenkins, which pulls the code from Github.
+* The ideal relationship between containers is as follow
 ![](https://raw.githubusercontent.com/airavata-courses/Persona/main/ref/diagrams/docker_relationship_diagram.png)
 
 ## Milestone 3 workflow:

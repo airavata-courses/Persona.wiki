@@ -5,8 +5,8 @@ Jmeter helps to find the bottlenecks around performance issues within our applic
 For the load testing, we have tested the Login, image service and landing page
 
 <details>
-<summary>We have performed the load test using 10000 threads with 10secs ramp-up time and with loop count 10 </summary>
-<h3>Login</h3>
+<summary>Login</summary>
+<h3>We have performed the load test using 10000 threads with 10secs ramp-up time and with loop count 10 </h3>
 
 Below is the snippet of our load test results  with 3 replicas
 

@@ -36,6 +36,7 @@ Login Service requires relatively lower process power, also is less easy to enco
 
 <details>
 <summary>Image Service</summary>
+<h4>The following graph will be representing download file functionality of image service</h4>
 <h3>3 replicas</h3>
 load test results:
 

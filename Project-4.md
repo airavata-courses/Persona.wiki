@@ -34,31 +34,38 @@ Login Service requires relatively lower process power, also is less easy to enco
 
 </details>
 
+***
+
 <details>
 <summary>Image Service</summary>
 <h4>The following graph will be representing download file functionality of image service</h4>
 <h3>3 replicas</h3>
 load test results:
 
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveService/three_replicas_repo.png)
 
 <br>
 Graph report:
 
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveService/three_replicas_responsetime.png)
 
 <br>
 
 <h3>5 replicas</h3>
 load test results:
 
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveService/five_replicas_repo.png)
 
 <br>
 
 Graph report:
 
-
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveService/five_replicas_response.png)
 
 </details>
-//////////////////////////////////////////////////////////////////
+
+***
+
 <details>
 <summary>Landing Pages</summary>
 <h3>We have performed the load test using 10000 threads with 10secs ramp-up time and with loop count 10 </h3>

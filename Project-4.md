@@ -4,7 +4,7 @@
 * Use Load testing, Fault Tolerance testing, and Spike Testing to define our system's capabilities and the maximum capacity of user we can withhold. 
 
 ## Testing Detail
-We have performed the load test using 10000 threads with 10secs ramp-up time and with loop count 10
+We have performed the load test using 10000 threads with 10secs ramp-up time and this continues till loop count 10
 <details>
 <summary><strong>Login</strong></summary>
 <br />
@@ -98,12 +98,23 @@ Graph:
 <h3>3 replicas</h3>
 load test results:
 
-![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveService/three_replicas_repo.png)
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/ThreeReplicaSummaryReport.png)
 <br>
 Graph report:
 
 ![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveService/three_replicas_responsetime.png)
 <br>
+
+Results
+<p float="left">
+  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/ThreeReplicaHitsperSecond.png" width="45%" />
+  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/ThreeReplicaTransactionsperSecond.png" width="45%" /> 
+  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/ThreeReplicaResponseTimesOverTime.png" width="45%" />
+
+  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/ThreeReplicaBytesThroughputOverTime.png" width="45%" />
+  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/ThreeReplicaActiveThreadsOverTime.png" width="45%" /> 
+ 
+</p>
 </li>
 
 
@@ -112,17 +123,30 @@ Graph report:
 <h3>5 replicas</h3>
 load test results:
 
-![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveService/five_replicas_repo.png)
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FiveReplicasSummaryReport.png)
 <br>
 Graph report:
 
 ![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveService/five_replicas_response.png)
+
+<br>
+
+Results
+<p float="left">
+  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/Five_replicasActiveThreadsOverTime.png" width="45%" />
+  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FiveReplicasTransactionsperSecond.png" width="45%" /> 
+  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FiveReplicasResponseTimesOverTime.png" width="45%" />
+
+  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FiveReplicasHitspersecond.png" width="45%" />
+  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FiveReplicasBytesThroughputOverTime.png" width="45%" /> 
+ 
+</p>
 </li>
 
 
 
 <li>
-The same as the login load testing, the 5 replicas are able to handle more throughput than the 3 replicas. Also, The graph might not show up very clearly, but the 5 replicas take 50% less response time compare to the 3 replicas. Because image service needs to handle larger file data, which the general response time is slower than the login load testing. 
+This Load test has been conducted aligning with the same thread config of the login service, From the results we can observe from the stats that with increase of 5 replicas, it can able to handle more throughput than the load test conducted with 3 replicas. Also, The graph might not show up very clearly, but the 5 replicas take 50% less response time compare to the 3 replicas. Because image service needs to handle larger file data, As we are retrieving the images through base64 format, thats causing the more response time than the login load testing. 
 </li>
 
 

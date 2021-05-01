@@ -5,13 +5,18 @@
 
 ## Testing Detail
 We have performed the load test using 10000 threads with 10secs ramp-up time and this continues till loop count 10
+
+
+
 <details>
 <summary><strong>Login</strong></summary>
 <br />
 <ul>
 <li>
 <details>
+
 <summary>Load Testing</summary>
+
 
 <ul>
 
@@ -29,7 +34,6 @@ Graph report:
 </li>
 
 
-
 <li>
 <h3>5 replicas</h3>
 load test results:
@@ -40,7 +44,6 @@ Graph report:
 
 ![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/UserService/five_replicas-graph.jmx.png)
 </li>
-
 
 
 <li>
@@ -54,6 +57,9 @@ Login Service requires relatively lower process power, also is less easy to enco
 </li>
 
 
+
+
+
 <li>
 <details>
 <summary>Fault Tolerance</summary>
@@ -64,10 +70,103 @@ Report:
 ![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/UserService/fault-tolerance-repo.png)
 </li>
 
+
 <li>
 Graph:
 
 ![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/UserService/fault-tolerance-graph.png)
+</li>
+
+
+<li>
+As you can see, even after killing some pods, the user service still runs very well with 10000 thread test, which implies the stability of the user service and the very less resource that it requires
+</li>
+
+</ul>
+</details>
+</li>
+
+
+
+
+
+<li>
+<details>
+<summary>Spike Testing</summary>
+<ul>
+
+<li>
+<h3>3 replicas</h3>
+spike test results:
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/UserService/SpikeTest/threeReplicasSummaryReport.png)
+<br />
+
+<details>
+<summary>Graph report</summary>
+
+<ul>
+<li>
+Transaction per Second
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/UserService/SpikeTest/threeReplicasTransactionsperSecond.png)
+</li>
+<li>
+Response Times Over Time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/UserService/SpikeTest/threeReplicasResponseTimesOverTime.png)
+</li>
+<li>
+Throughput over time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/UserService/SpikeTest/threeReplicasBytesThroughputOverTime.png)
+</li>
+</ul>
+</details>
+<br>
+</li>
+
+
+
+<li>
+
+<h3>5 replicas</h3>
+load test results:
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/UserService/SpikeTest/fiveReplicas_summaryreport.png)
+<br />
+
+
+<details>
+<summary>Graph report</summary>
+
+<ul>
+
+<li>
+Ultimate Thread Group Setup
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/UserService/SpikeTest/UltimateThreadGroupSetup.png)
+</li>
+
+<li>
+Transaction Per Second
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/UserService/SpikeTest/fiveReplicasTransactionsperSecond.png)
+</li>
+
+<li>
+Active Threads over time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/UserService/SpikeTest/threeReplicasActiveThreadsOverTime.png)
+</li>
+
+<li>
+Throughput over time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/UserService/SpikeTest/FiveReplocasBytesThroughputOverTime.png)
+</li>
+</ul>
+</details>
 </li>
 
 </ul>
@@ -105,16 +204,36 @@ Graph report:
 ![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveService/three_replicas_responsetime.png)
 <br>
 
-Results
-<p float="left">
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/ThreeReplicaHitsperSecond.png" width="45%" />
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/ThreeReplicaTransactionsperSecond.png" width="45%" /> 
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/ThreeReplicaResponseTimesOverTime.png" width="45%" />
+<details>
+<summary>Detailed Graph Results</summary>
+<ul>
+<li>
+Hit Per Second
 
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/ThreeReplicaBytesThroughputOverTime.png" width="45%" />
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/ThreeReplicaActiveThreadsOverTime.png" width="45%" /> 
- 
-</p>
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/ThreeReplicaHitsperSecond.png)
+</li>
+<li>
+Transactions per second
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/ThreeReplicaTransactionsperSecond.png)
+</li>
+<li>
+Response Times Over Time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/ThreeReplicaResponseTimesOverTime.png)
+</li>
+<li>
+Throughput over time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/ThreeReplicaBytesThroughputOverTime.png)
+</li>
+<li>
+Threads over time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/ThreeReplicaActiveThreadsOverTime.png)
+</li>
+</ul>
+</details>
 </li>
 
 
@@ -130,17 +249,36 @@ Graph report:
 ![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveService/five_replicas_response.png)
 
 <br>
+<details>
+<summary>Detailed Graph Results</summary>
+<ul>
+<li>
+Hit Per Second
 
-Results
-<p float="left">
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/Five_replicasActiveThreadsOverTime.png" width="45%" />
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FiveReplicasTransactionsperSecond.png" width="45%" /> 
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FiveReplicasResponseTimesOverTime.png" width="45%" />
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FiveReplicasHitspersecond.png)
+</li>
+<li>
+Transactions per second
 
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FiveReplicasHitspersecond.png" width="45%" />
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FiveReplicasBytesThroughputOverTime.png" width="45%" /> 
- 
-</p>
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FiveReplicasTransactionsperSecond.png)
+</li>
+<li>
+Response Times Over Time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FiveReplicasResponseTimesOverTime.png)
+</li>
+<li>
+Throughput over time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FiveReplicasBytesThroughputOverTime.png)
+</li>
+<li>
+Threads over time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/Five_replicasActiveThreadsOverTime.png)
+</li>
+</ul>
+</details>
 </li>
 
 
@@ -171,22 +309,44 @@ Graph:
 
 ![](https://github.com/airavata-courses/Persona/blob/Jmeter/ref/Jmeter/DriveService/fault_tolerance_responsetime.png)
 
-Results
-<p float="left">
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FaultToleranceBytesThroughputOverTime.png" width="45%" />
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/Faulttolerance_TransactionsperSecond.png" width="45%" /> 
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/faultToleranceActiveThreadsOverTime.png" width="45%" />
+<details>
+<summary>Detailed Graph Results</summary>
+<ul>
+<li>
+Hit Per Second
 
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/faultToleranceHitsperSecond.png" width="45%" />
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/faultToleranceResponseOverTime.png" width="45%" /> 
- 
-</p>
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/faultToleranceHitsperSecond.png)
+</li>
+<li>
+Transactions per second
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/Faulttolerance_TransactionsperSecond.png)
+</li>
+<li>
+Response Times Over Time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/faultToleranceResponseOverTime.png)
+</li>
+<li>
+Throughput over time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FaultToleranceBytesThroughputOverTime.png)
+</li>
+<li>
+Threads over time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/faultToleranceActiveThreadsOverTime.png)
+</li>
+</ul>
+</details>
+
 </li>
 
 </ul>
 </details>
 </li>
-</ul>
+
+<li>
 
 <details>
 <summary>Spike Testing</summary>
@@ -194,24 +354,64 @@ Results
 <li>
 Report:
 
-![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FaultToleranceSummaryReport.png)
+![](https://github.com/airavata-courses/Persona/blob/Jmeter/ref/Jmeter/DriveServiceNew/SpikeTesting/three_replicasSummaryReport.png?raw=true)
 </li>
 
 <li>
 Graph:
+<details>
+<summary>Three Replicas Detailed Graph Results</summary>
+<ul>
+<li>
+Transactions per second
 
-![](https://github.com/airavata-courses/Persona/blob/Jmeter/ref/Jmeter/DriveService/fault_tolerance_responsetime.png)
+![](https://github.com/airavata-courses/Persona/blob/Jmeter/ref/Jmeter/DriveServiceNew/SpikeTesting/threereplicasTransactionsperSecond.png?raw=true)
+</li>
+<li>
+Response Times Over Time
 
-Results
-<p float="left">
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/FaultToleranceBytesThroughputOverTime.png" width="45%" />
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/Faulttolerance_TransactionsperSecond.png" width="45%" /> 
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/faultToleranceActiveThreadsOverTime.png" width="45%" />
+![](https://github.com/airavata-courses/Persona/blob/Jmeter/ref/Jmeter/DriveServiceNew/SpikeTesting/threeReplicasResponseTimesOverTime.png?raw=true)
+</li>
+<li>
+Throughput over time
 
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/faultToleranceHitsperSecond.png" width="45%" />
-  <img src="https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/faultToleranceResponseOverTime.png" width="45%" /> 
- 
-</p>
+![](https://github.com/airavata-courses/Persona/blob/Jmeter/ref/Jmeter/DriveServiceNew/SpikeTesting/ThreeReplicasBytesThroughputOverTime.png?raw=true)
+</li>
+<li>
+Threads over time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/SpikeTesting/spikeTestingActive%20ThreadsOverTime.png)
+</li>
+</ul>
+</details>
+
+
+
+<details>
+<summary>Five Replicas Detailed Graph Results</summary>
+<ul>
+<li>
+Transactions per second
+
+![](https://github.com/airavata-courses/Persona/blob/Jmeter/ref/Jmeter/DriveServiceNew/SpikeTesting/threereplicasTransactionsperSecond.png?raw=true)
+</li>
+<li>
+Response Times Over Time
+
+![](https://github.com/airavata-courses/Persona/blob/Jmeter/ref/Jmeter/DriveServiceNew/SpikeTesting/threeReplicasResponseTimesOverTime.png?raw=true)
+</li>
+<li>
+Throughput over time
+
+![](https://github.com/airavata-courses/Persona/blob/Jmeter/ref/Jmeter/DriveServiceNew/SpikeTesting/ThreeReplicasBytesThroughputOverTime.png?raw=true)
+</li>
+<li>
+Threads over time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/DriveServiceNew/SpikeTesting/spikeTestingActive%20ThreadsOverTime.png)
+</li>
+</ul>
+</details>
 </li>
 
 </ul>

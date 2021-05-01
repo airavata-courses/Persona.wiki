@@ -45,7 +45,7 @@ For CI/CD part we have used Jenkins that is deployed on a VM on jetstream. We ha
 <br>
 
 ***
-Jenkins can be accessed at [Persona_Jenkins](http://149.165.170.161:8080/job/persona/)
+<!-- Jenkins can be accessed at [Persona_Jenkins](http://149.165.170.161:8080/job/persona/)  -->
  
 <br>
 UserName: personateam

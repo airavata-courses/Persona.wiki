@@ -493,7 +493,89 @@ Graph:
 </li>
 </ul>
 
+<li>
+<details>
+<summary>Spike Testing</summary>
+<ul>
 
+<li>
+<h3>3 replicas</h3>
+spike test results:
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/LandingPage/SpikeTest/threeReplicas_SummaryReport.png)
+<br />
+
+<details>
+<summary>Graph report</summary>
+
+<ul>
+<li>
+Transaction per Second
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/LandingPage/SpikeTest/threereplicasTransactionsperSecond.png)
+</li>
+<li>
+Response Times Over Time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/LandingPage/SpikeTest/threeReplicasResponseTimesOverTime.png)
+</li>
+<li>
+Throughput over time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/LandingPage/SpikeTest/threeReplicasBytesThroughputOverTime.png)
+</li>
+</ul>
+</details>
+<br>
+</li>
+
+
+
+<li>
+
+<h3>5 replicas</h3>
+load test results:
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/LandingPage/SpikeTest/fiveReplicasSummaryReport.png)
+<br />
+
+
+<details>
+<summary>Graph report</summary>
+
+<ul>
+
+<li>
+Ultimate Thread Group Setup
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/UserService/SpikeTest/UltimateThreadGroupSetup.png)
+</li>
+
+<li>
+Transaction Per Second
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/LandingPage/SpikeTest/fiveReplicasrequestoverfailure.png)
+</li>
+
+<li>
+Active Threads over time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/LandingPage/SpikeTest/fivereplicasActiveThreadsOverTime.png)
+</li>
+
+<li>
+Throughput over time
+
+![](https://raw.githubusercontent.com/airavata-courses/Persona/Jmeter/ref/Jmeter/LandingPage/SpikeTest/fiveReplicasBytesThroughputOverTime.png)
+</li>
+</ul>
+</details>
+</li>
+
+</ul>
+</details>
+</li>
+</ul>
 
 
 </details>

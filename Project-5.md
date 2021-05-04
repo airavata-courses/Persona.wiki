@@ -7,6 +7,7 @@
 
 
 
+
 # Deployment Details
 <details>
 <summary>Blue Green Deployment</summary>
@@ -65,3 +66,6 @@ ISTIO will be setted up for better communication between each microservices, the
 * Blue Green Deployment can greatly decrease the downtime caused by large updates
 * Microservice communication can be further strengthened with ISTIO
 * ......
+
+* IU : http://149.165.172.87/
+* TACC: http://129.114.17.86/ 

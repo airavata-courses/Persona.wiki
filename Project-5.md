@@ -5,6 +5,8 @@
 * Switching between IU and TACC over any failure using Bluegreen deployment
 * Testing the failure scenario
 
+
+
 # Deployment Details
 <details>
 <summary>Blue Green Deployment</summary>
@@ -15,13 +17,13 @@ We originally deployed on TACC with 1 kubernete cluster. It will serve as our Bl
 <li> Step 3 </li>
 <li> ...... </li>
 </ul>
-The green deployment IP address is 8.8.8.8. It will contain basically the same functionality with blue deployment. Blue and Green Deployment will be switching alternately when a large update is made, which will minimize the down time of our web-application
+The green deployment IP address is 129.114.17.86. It will contain basically the same functionality with blue deployment. Blue and Green Deployment will be switching alternately when a large update is made, which will minimize the downtime of our web-application
 </details>
 
 <br />
 
 <details>
-<summary>Blue Green Pipeline with Jenkins</summary>
+<summary>Deploying with Jenkins</summary>
 Have a environment variable that represents whether the current code is deployed in Blue or Green server. 
 If there is a major update, change the environment variable to the opposite (if it indicate blue, change it to green, vise versa)
 <br />
@@ -31,8 +33,8 @@ If there is a major update, change the environment variable to the opposite (if 
 <li> running the unit tests of the services </li>
 <li> Building the docker image and pushing it into the docker hub </li>
 <li> Deleting the Local Image </li>
-<li> Target the corresponding server (IU or TACC), according to the environment variable </li>
-<li> SSH into kubernetes and applying the deployment files to create a pod/service </li>
+<li> Deploying on both IU and TACC instances </li>
+
 </ul>
 </details>
 
